@@ -14,6 +14,26 @@ The application has three user roles:
 - **Teachers** can approve bookings and bands, manage student strikes, and record attendance.
 - **Administrators** have teacher capabilities plus room administration, user role administration through the backend, and access to the audit viewer.
 
+## Screenshots
+
+The following screenshots are real captures from the deployed rehearsal application and use synthetic data only:
+
+![Dashboard](docs/screenshots/dashboard_teacher.png)
+![Dashboard2](docs/screenshots/dashboard_student.png)
+
+![Bookings](docs/screenshots/bookings_teacher.png)
+![Bookings2](docs/screenshots/bookings_student.png)
+
+![Bands](docs/screenshots/bands_teacher.png)
+![Bands2](docs/screenshots/bands_student.png)
+
+![Rooms](docs/screenshots/rooms_teacher.png)
+![Rooms2](docs/screenshots/rooms_student.png)
+
+![Students](docs/screenshots/students_teacher.png)
+
+![Admin](docs/screenshots/admin_teacher.png)
+
 ## Key Features
 
 ### Authentication & Access Control
@@ -100,18 +120,6 @@ Attendance updates are restricted to authorised staff, approved bookings, associ
 - Admin-only audit viewer.
 - Date, action, actor, and entity-type filters.
 - Cursor-based audit pagination.
-
-## Screenshots
-
-The following screenshots are real captures from the deployed rehearsal application and use synthetic data only:
-
-![Dashboard](docs/screenshots/dashboard.png)
-
-![Room timetable](docs/screenshots/room-timetable.png)
-
-![Bands](docs/screenshots/bands.png)
-
-![Admin audit viewer](docs/screenshots/admin-audit.png)
 
 ## Architecture
 
