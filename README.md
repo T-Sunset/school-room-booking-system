@@ -20,23 +20,23 @@ The following screenshots are real captures from the deployed rehearsal applicat
 
 ![Dashboard](docs/screenshots/dashboard_teacher.png)
 
-![Dashboard2](docs/screenshots/dashboard_student.png)
+![Dashboard2](docs/screenshots/dashboard_student.PNG)
 
-![Bookings](docs/screenshots/bookings_teacher.png)
+![Bookings](docs/screenshots/bookings_teacher.PNG)
 
-![Bookings2](docs/screenshots/bookings_student.png)
+![Bookings2](docs/screenshots/bookings_student.PNG)
 
-![Bands](docs/screenshots/bands_teacher.png)
+![Bands](docs/screenshots/bands_teacher.PNG)
 
-![Bands2](docs/screenshots/bands_student.png)
+![Bands2](docs/screenshots/bands_student.PNG)
 
-![Rooms](docs/screenshots/rooms_teacher.png)
+![Rooms](docs/screenshots/rooms_teacher.PNG)
 
-![Rooms2](docs/screenshots/rooms_student.png)
+![Rooms2](docs/screenshots/rooms_student.PNG)
 
-![Students](docs/screenshots/students_teacher.png)
+![Students](docs/screenshots/students_teacher.PNG)
 
-![Admin](docs/screenshots/admin_teacher.png)
+![Admin](docs/screenshots/admin_teacher.PNG)
 
 ## Key Features
 
