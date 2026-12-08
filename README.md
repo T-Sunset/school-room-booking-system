@@ -18,24 +18,34 @@ The application has three user roles:
 
 The following screenshots are real captures from the deployed rehearsal application and use synthetic data only:
 
+### Dashboard
+#### Staff View
 ![Dashboard](docs/screenshots/dashboard_teacher.png)
-
+#### Student View
 ![Dashboard2](docs/screenshots/dashboard_student.PNG)
 
+### Bookings Page
+#### Staff View
 ![Bookings](docs/screenshots/bookings_teacher.PNG)
-
+#### Student View
 ![Bookings2](docs/screenshots/bookings_student.PNG)
 
+### Bands Page
+#### Staff View
 ![Bands](docs/screenshots/bands_teacher.PNG)
-
+#### Student View
 ![Bands2](docs/screenshots/bands_student.PNG)
 
+### Rooms Page
+#### Staff View
 ![Rooms](docs/screenshots/rooms_teacher.PNG)
-
+#### Student View
 ![Rooms2](docs/screenshots/rooms_student.PNG)
 
+### Student List (Staff Only)
 ![Students](docs/screenshots/students_teacher.PNG)
 
+### Admin Log (Staff Only)
 ![Admin](docs/screenshots/admin_teacher.PNG)
 
 ## Key Features
