@@ -19,15 +19,19 @@ The application has three user roles:
 The following screenshots are real captures from the deployed rehearsal application and use synthetic data only:
 
 ![Dashboard](docs/screenshots/dashboard_teacher.png)
+
 ![Dashboard2](docs/screenshots/dashboard_student.png)
 
 ![Bookings](docs/screenshots/bookings_teacher.png)
+
 ![Bookings2](docs/screenshots/bookings_student.png)
 
 ![Bands](docs/screenshots/bands_teacher.png)
+
 ![Bands2](docs/screenshots/bands_student.png)
 
 ![Rooms](docs/screenshots/rooms_teacher.png)
+
 ![Rooms2](docs/screenshots/rooms_student.png)
 
 ![Students](docs/screenshots/students_teacher.png)
